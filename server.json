@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.shixinquanwpx-design/trackdealsignal-mcp",
+  "title": "TrackDealSignal SaaS Renewal Benchmarks",
+  "description": "Read-only MCP server for B2B SaaS auto-renewal benchmarks, written cancellation notice windows (200+ vendors), cutoff date calculation, and plan sizing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.trackdealsignal.com/api/mcp",
+  "repository": {
+    "url": "https://github.com/shixinquanwpx-design/trackdealsignal-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.trackdealsignal.com/api/mcp"
+    }
+  ]
+}
