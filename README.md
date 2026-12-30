@@ -45,3 +45,9 @@ curl -s -X POST https://www.trackdealsignal.com/api/mcp \
 - Strictly **read-only** (no write operations, no PII, no API keys required).
 - Code license: **MIT**
 - Benchmark dataset license: **CC BY 4.0** (cite `TrackDealSignal`, `https://doi.org/10.5281/zenodo.25711518`)
+
+## Glama MCP Listing
+
+Listed on [Glama MCP Servers](https://glama.ai/mcp/servers/shixinquanwpx-design/trackdealsignal-mcp) — browse the server's 4 read-only tools, check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+[![trackdealsignal-mcp MCP server](https://glama.ai/mcp/servers/shixinquanwpx-design/trackdealsignal-mcp/badge)](https://glama.ai/mcp/servers/shixinquanwpx-design/trackdealsignal-mcp)
